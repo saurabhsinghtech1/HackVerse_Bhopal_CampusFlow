@@ -1,0 +1,247 @@
+{
+  "library": {
+    "seats": [
+      {
+        "id": "A01",
+        "zone": "Quiet Zone",
+        "status": "Available",
+        "bookedBy": ""
+      },
+      {
+        "id": "A02",
+        "zone": "Quiet Zone",
+        "status": "Available",
+        "bookedBy": ""
+      },
+      {
+        "id": "A03",
+        "zone": "Quiet Zone",
+        "status": "Available",
+        "bookedBy": ""
+      },
+      {
+        "id": "A04",
+        "zone": "Quiet Zone",
+        "status": "Available",
+        "bookedBy": ""
+      },
+      {
+        "id": "B01",
+        "zone": "Discussion Zone",
+        "status": "Available",
+        "bookedBy": ""
+      },
+      {
+        "id": "B02",
+        "zone": "Discussion Zone",
+        "status": "Available",
+        "bookedBy": ""
+      },
+      {
+        "id": "B03",
+        "zone": "Discussion Zone",
+        "status": "Available",
+        "bookedBy": ""
+      },
+      {
+        "id": "B04",
+        "zone": "Discussion Zone",
+        "status": "Available",
+        "bookedBy": ""
+      },
+      {
+        "id": "C01",
+        "zone": "Digital Zone",
+        "status": "Available",
+        "bookedBy": ""
+      },
+      {
+        "id": "C02",
+        "zone": "Digital Zone",
+        "status": "Available",
+        "bookedBy": ""
+      },
+      {
+        "id": "C03",
+        "zone": "Digital Zone",
+        "status": "Booked",
+        "bookedBy": "Demo Student"
+      },
+      {
+        "id": "C04",
+        "zone": "Digital Zone",
+        "status": "Available",
+        "bookedBy": ""
+      }
+    ]
+  },
+  "canteen": {
+    "menu": [
+      {
+        "id": "M01",
+        "name": "Veg Sandwich",
+        "description": "Fresh vegetables, mint chutney",
+        "price": 45,
+        "category": "Snacks",
+        "emoji": "🥪"
+      },
+      {
+        "id": "M02",
+        "name": "Masala Dosa",
+        "description": "Crispy dosa with sambar",
+        "price": 65,
+        "category": "Meals",
+        "emoji": "🥞"
+      },
+      {
+        "id": "M03",
+        "name": "Paneer Roll",
+        "description": "Paneer tikka with fresh wrap",
+        "price": 70,
+        "category": "Snacks",
+        "emoji": "🌯"
+      },
+      {
+        "id": "M04",
+        "name": "Poha",
+        "description": "Indori-style poha with sev",
+        "price": 30,
+        "category": "Breakfast",
+        "emoji": "🍲"
+      },
+      {
+        "id": "M05",
+        "name": "Cold Coffee",
+        "description": "Chilled coffee drink",
+        "price": 50,
+        "category": "Drinks",
+        "emoji": "🥤"
+      },
+      {
+        "id": "M06",
+        "name": "Veg Thali",
+        "description": "Daily homestyle meal",
+        "price": 90,
+        "category": "Meals",
+        "emoji": "🍱"
+      }
+    ],
+    "orders": [
+      {
+        "id": "CF911172",
+        "customerName": "veg sandwich",
+        "items": [
+          {
+            "id": "M01",
+            "name": "Veg Sandwich",
+            "price": 45,
+            "quantity": 1
+          }
+        ],
+        "total": 45,
+        "status": "Preparing",
+        "createdAt": "2026-12-08T07:28:31.172Z"
+      }
+    ]
+  },
+  "issues": [
+    {
+      "id": "ISS-12884",
+      "title": "Camera not working",
+      "category": "Classroom",
+      "description": "Camera is not working in classroom",
+      "reporter": "Shivam",
+      "status": "Submitted",
+      "createdAt": "2026-12-08T08:18:32.884Z"
+    },
+    {
+      "id": "ISS-10241",
+      "title": "Projector not working",
+      "category": "Classroom",
+      "description": "Projector in a demo classroom needs attention.",
+      "reporter": "Demo Student",
+      "status": "In Progress"
+    },
+    {
+      "id": "ISS-10240",
+      "title": "Water cooler maintenance",
+      "category": "Facilities",
+      "description": "Water cooler requires routine maintenance.",
+      "reporter": "Demo Student",
+      "status": "Submitted"
+    }
+  ],
+  "activity": [
+    {
+      "title": "New campus issue reported",
+      "detail": "Camera not working · Classroom",
+      "time": "Just now",
+      "type": "issue"
+    },
+    {
+      "title": "Seat B02 booking cancelled",
+      "detail": "Demo Student cancelled the reservation",
+      "time": "Just now",
+      "type": "library"
+    },
+    {
+      "title": "Seat A02 booking cancelled",
+      "detail": "Demo Student cancelled the reservation",
+      "time": "Just now",
+      "type": "library"
+    },
+    {
+      "title": "Seat A01 booking cancelled",
+      "detail": "Shivam Singh cancelled the reservation",
+      "time": "Just now",
+      "type": "library"
+    },
+    {
+      "title": "Seat A01 booked",
+      "detail": "Shivam Singh reserved a library seat",
+      "time": "Just now",
+      "type": "library"
+    },
+    {
+      "title": "Order CF911172 placed",
+      "detail": "veg sandwich · ₹45",
+      "time": "Just now",
+      "type": "canteen"
+    },
+    {
+      "title": "Library seat A02 reserved",
+      "detail": "Quiet Zone · Demo Student",
+      "time": "Today",
+      "type": "library"
+    },
+    {
+      "title": "Canteen is ready",
+      "detail": "Explore today's sample menu",
+      "time": "Today",
+      "type": "canteen"
+    },
+    {
+      "title": "Campus issue tracker is active",
+      "detail": "Submit and track demo requests",
+      "time": "Today",
+      "type": "issue"
+    }
+  ],
+  "notices": [
+    {
+      "tag": "CAMPUS UPDATE",
+      "title": "Library extended hours",
+      "detail": "The reading hall is open until 8:00 PM this week."
+    },
+    {
+      "tag": "CANTEEN",
+      "title": "Today's special is live",
+      "detail": "Check the canteen menu for today's featured items."
+    },
+    {
+      "tag": "FACILITIES",
+      "title": "Report campus issues online",
+      "detail": "Track service requests from the Issues section."
+    }
+  ]
+}
